@@ -1,0 +1,13 @@
+# Data: too big / downloadable (see README)
+data/raw/
+data/processed/*
+!data/processed/patients.csv
+
+# Jupyter auto-backups
+.ipynb_checkpoints/
+
+# Secrets and system files
+.env
+.DS_Store
+Thumbs.db
+__pycache__/
